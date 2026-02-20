@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+google-adk
+beautifulsoup4
+requests
+chromadb
